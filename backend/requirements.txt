@@ -1,0 +1,9 @@
+flask
+flask-cors
+google-generativeai
+flask
+torch
+torchvision
+transformers
+pillow
+openai
